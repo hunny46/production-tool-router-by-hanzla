@@ -1,6 +1,6 @@
 # Production Tool Router by Hanzla
 
-Choose a video toolchain by running a small representative feasibility check.
+Compare video production tools using a small feasibility check and a fallback for the critical step.
 
 Created by **Hanzla Madni**, Creative Director. [@hunny46](https://github.com/hunny46)
 
@@ -11,3 +11,7 @@ Clone this repository or download its ZIP. Copy the folder into your Codex skill
 ## Companion workflow
 
 [Creator Project Director](creator-project-director.md)
+
+## Example
+
+Build one lower third in two tools. Compare how easily a name changes and whether each can export transparency.
